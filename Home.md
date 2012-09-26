@@ -1,0 +1,1 @@
+Welcome to the skeleton-test-suite-generator wiki!
