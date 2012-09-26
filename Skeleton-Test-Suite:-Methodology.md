@@ -51,9 +51,9 @@ Equally, there are shortfalls which cannot be addressed by this approach, or at 
 * It is difficult to represent the number of combinations of file implied by DROID signature syntax
 * Skeleton files for OLE2 and container based formats are difficult to create
 
-###Benefits To be decided
+###Benefits? To be decided
 
-* More confidence to create signatures based on format specifications alone, e.g. taking this example of a specification for the 'LocoScript 1' file format. Following best practice to create the signature, and testing with a skeleton file against the skeleton suite means we can avoid collisions and mis-identifications and begin to think about incorporating signatures generated like this in a format registry. 
+* We can perhaps have more confidence to create signatures based on format specifications alone, e.g. taking this example of a specification for the 'LocoScript 1' file format we have everything needed to create a signature and skeleton-files. Following best practice to create the signature, and testing with skeleton files and against the skeleton suite means we can avoid collisions and mis-identifications and begin to think about incorporating signatures generated like this in _a_ format registry. 
 
 ##The need for a fully-fledged test-suite
 
