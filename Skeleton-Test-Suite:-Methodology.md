@@ -14,33 +14,51 @@ Copy and paste the sequence ```CA FE BA BE``` into a hex editor, save it, prefer
 
 Because this byte sequence is so short and the signature so specific, it is unlikely that it would clash with another in the PRONOM database. A signature for a format that, for example, is only looking for the hex sequence ```CAFE``` at the beginning of a file, or one including DROID regular expression syntaxt, e.g. ```CA[FA:FF]{1}BE``` will match this file. By creating the skeleton file and checking its identification in DROID we can **prove** that no signatures with a similar footprint exist in PRONOM; further testing of new signatures against this file and files representing the rest of the signatures in the PRONOM database in future can **prove** that no signatures are put into the database which will jeopardise the uniqueness of this identification. This is the premis on which this work is based. 
 
+##Methodology
+
+- create / submit / host
+- if collision consider modifying signature being worked on or of the existing signature in the PRONOM database. 
+- in doing this, and submitting a shell then communication between both parties is transparent. The benefits of submitting a format sample should be apparent, but experience has shown this isn't always possible
+- Manual is important. Automate large bouts of development?
+
+http://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf
+http://test.linkeddatapronom.nationalarchives.gov.uk/sigdev/index.htm 
+
+
+
+FAQs 
+
+How do I insert a massive number of bytes in one go? Modern hex editors, such
+as HxD allow for the insertion of a set number of same value bytes, e.g. 
+65536 null bytes.
+
 ###Benefits
 
 While still attempting to understand the benefits of this approach, some are immediately apparent:
 
 * Users can understand the stability of DROID Signature File releases over time through testing
 * The files can be easily embedded in unit tests in the [DROID project](http://digital-preservation.github.com/droid/)
-* A properly hosted suite of these files will be free from IPR issues that might exist in user submitted 
-* Signature collisions can be detected
+* A properly hosted suite of these files will be free from IPR issues that might exist in user submitted files
+* Signature collisions can be detected automatically
+* Skeleton files can be used in any tool adopting DROID signature syntax and so this methodology can also benefit the work done on the Open Planets Foundation (OPF) [FIDO](http://www.openplanetsfoundation.org/software/fido) project
+* It is easier to complete signature development and submit it to The National Archives
 
 ###Shortfalls
 
 Equally, there are shortfalls which cannot be addressed by this approach, or at least, be _easily_ addressed by this approach:
 
 * The suite only ensures DROID can find what it expects to find
-* 
+* It is difficult to represent the number of combinations of file implied by DROID signature syntax
+* Skeleton files for OLE2 and container based formats are difficult to create
 
+###Benefits To be decided
 
-
-
-##Methodology
-
-- create / submit / host
+* More confidence to create signatures based on format specifications alone, e.g. taking this example of a specification for the 'LocoScript 1' file format. Following best practice to create the signature, and testing with a skeleton file against the skeleton suite means we can avoid collisions and mis-identifications and begin to think about incorporating signatures generated like this in a format registry. 
 
 ##The need for a fully-fledged test-suite
 
 Identification is only the _first line_ of digital preservation. This tool, and the potential test suite only ensures the consistency and accuracy of identification from one of the most important tools used for this purpose currently. The development of this work came out of an approach taken during the development of DROID 6.1 at The National Archives. It also complements a paper written by Fetherston and Gollins at The National Archives and published in the International Journal of Digital Curation:
 
-Fetherston, A., Gollins, T. (2012). Towards the Development of a Test Corpus of Digital Objects for the Evaluation of File Format Identification Tools and Signatures. The International Journal of Digital Curation, 7, 16-26. Retrieved from [doi.org/10.2218/ijdc.v7i1.211](doi.org/10.2218/ijdc.v7i1.211)
+Fetherston, A., Gollins, T. (2012). Towards the Development of a Test Corpus of Digital Objects for the Evaluation of File Format Identification Tools and Signatures. _The International Journal of Digital Curation_, 7, 16-26. Retrieved from [doi.org/10.2218/ijdc.v7i1.211](doi.org/10.2218/ijdc.v7i1.211)
 
 After identification, it is my view that **validation** is the _second line_ of Digital Preservation. It is at this stage when I feel a fully-fledged test suite will be most beneficial. While also pushing identification tools further, it is the ability for tools in the second stage of the digital preservation workflow to be able to read established 'ground-truthed' files, identify them, understand their properties and be able to present those properties to users and systems to be able to make digital preservation decisions about. This cannot _realistically_ be achieved with a skeleton corpus. 
