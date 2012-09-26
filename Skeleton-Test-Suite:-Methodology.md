@@ -20,17 +20,13 @@ Because this byte sequence is so short and the signature so specific, it is unli
 - if collision consider modifying signature being worked on or of the existing signature in the PRONOM database. 
 - in doing this, and submitting a shell then communication between both parties is transparent. The benefits of submitting a format sample should be apparent, but experience has shown this isn't always possible
 - Manual is important. Automate large bouts of development?
+- Modern hex editors, such as [HxD](http://mh-nexus.de/en/hxd/) allow for the insertion of a set number of same value bytes, e.g. 65536 null bytes.This makes the development of these files manually much more manageable. 
 
+####How to research and develop signatures for file format identification
 http://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf
+
+####Signature Development Utility 
 http://test.linkeddatapronom.nationalarchives.gov.uk/sigdev/index.htm 
-
-
-
-FAQs 
-
-How do I insert a massive number of bytes in one go? Modern hex editors, such
-as [HxD](http://mh-nexus.de/en/hxd/) allow for the insertion of a set number of same value bytes, e.g. 
-65536 null bytes.
 
 ###Benefits
 
