@@ -29,7 +29,7 @@ http://test.linkeddatapronom.nationalarchives.gov.uk/sigdev/index.htm
 FAQs 
 
 How do I insert a massive number of bytes in one go? Modern hex editors, such
-as HxD allow for the insertion of a set number of same value bytes, e.g. 
+as [HxD](http://mh-nexus.de/en/hxd/) allow for the insertion of a set number of same value bytes, e.g. 
 65536 null bytes.
 
 ###Benefits
@@ -53,7 +53,7 @@ Equally, there are shortfalls which cannot be addressed by this approach, or at 
 
 ###Benefits? To be decided
 
-* We can perhaps have more confidence to create signatures based on format specifications alone, e.g. taking this example of a specification for the 'LocoScript 1' file format we have everything needed to create a signature and skeleton-files. Following best practice to create the signature, and testing with skeleton files and against the skeleton suite means we can avoid collisions and mis-identifications and begin to think about incorporating signatures generated like this in _a_ format registry. 
+* We can perhaps have more confidence to create signatures based on format specifications alone, e.g. taking this example of a specification for the ['LocoScript 1' file format](http://www.seasip.demon.co.uk/Unix/Joyce/ls1frm.html) we have everything needed to create a signature and skeleton-files. Following best practice to create the signature, and testing with skeleton files and against the skeleton suite means we can avoid collisions and mis-identifications and begin to think about incorporating signatures generated like this in _a_ format registry. 
 
 ##The need for a fully-fledged test-suite
 
