@@ -18,7 +18,29 @@ Because this byte sequence is so short and the signature so specific, it is unli
 
 While still attempting to understand the benefits of this approach, some are immediately apparent:
 
+* Users can understand the stability of DROID Signature File releases over time through testing
+* The files can be easily embedded in unit tests in the [DROID project](http://digital-preservation.github.com/droid/)
+* A properly hosted suite of these files will be free from IPR issues that might exist in user submitted 
+* Signature collisions can be detected
 
 ###Shortfalls
 
 Equally, there are shortfalls which cannot be addressed by this approach, or at least, be _easily_ addressed by this approach:
+
+* The suite only ensures DROID can find what it expects to find
+* 
+
+
+
+
+##Methodology
+
+- create / submit / host
+
+##The need for a fully-fledged test-suite
+
+Identification is only the _first line_ of digital preservation. This tool, and the potential test suite only ensures the consistency and accuracy of identification from one of the most important tools used for this purpose currently. The development of this work came out of an approach taken during the development of DROID 6.1 at The National Archives. It also complements a paper written by Fetherston and Gollins at The National Archives and published in the International Journal of Digital Curation:
+
+Fetherston, A., Gollins, T. (2012). Towards the Development of a Test Corpus of Digital Objects for the Evaluation of File Format Identification Tools and Signatures. The International Journal of Digital Curation, 7, 16-26. Retrieved from [doi.org/10.2218/ijdc.v7i1.211](doi.org/10.2218/ijdc.v7i1.211)
+
+After identification, it is my view that **validation** is the _second line_ of Digital Preservation. It is at this stage when I feel a fully-fledged test suite will be most beneficial. While also pushing identification tools further, it is the ability for tools in the second stage of the digital preservation workflow to be able to read established 'ground-truthed' files, identify them, understand their properties and be able to present those properties to users and systems to be able to make digital preservation decisions about. This cannot _realistically_ be achieved with a skeleton corpus. 
