@@ -23,7 +23,8 @@ Because this byte sequence is so short and the signature so specific, it is unli
 - Modern hex editors, such as [HxD](http://mh-nexus.de/en/hxd/) allow for the insertion of a set number of same value bytes, e.g. 65536 null bytes.This makes the development of these files manually much more manageable. 
 - New signature file equals new tag of the repository in GitHub
 - New signature file should see a submission of skeleton files for the repository in GitHub
-- Should avoid auto-generation of suite, but perhaps this is the most workable solution
+- Should avoid auto-generation of suite, but perhaps this is the most sustainable solution
+- Issue? Formats, e.g. Standard PDF, PDF 1.4 fmt/18 Artificially condensed in automated output: %PDF-1.4%%EOF - Is there rational to samples like this padded, or is this requirement in the first place just a psychological illusion and in the second, nice to have to push DROID harder? (randomness)
 - Tags can be used to view consistency between skeleton suite files
 
 ####How to research and develop signatures for file format identification
