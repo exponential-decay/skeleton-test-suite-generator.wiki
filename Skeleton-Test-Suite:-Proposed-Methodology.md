@@ -26,6 +26,7 @@ Because this byte sequence is so short and the signature so specific, it is unli
 - Should avoid auto-generation of suite, but perhaps this is the most sustainable solution
 - Issue? Formats, e.g. Standard PDF, PDF 1.4 fmt/18 Artificially condensed in automated output: %PDF-1.4%%EOF - Is there rational to samples like this padded, or is this requirement in the first place just a psychological illusion and in the second, nice to have to push DROID harder? (randomness)
 - Tags can be used to view consistency between skeleton suite files
+- Integrity of data relies immediately on the identification of the format (being able to retrieve the data dependent on being able to read the format to retrieve it) and format identification relies on the integrity and quality of resources such as PRONOM and the skeleton suite has been able to demonstrate areas in PRONOM that need improving...
 
 ####How to research and develop signatures for file format identification
 http://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf
