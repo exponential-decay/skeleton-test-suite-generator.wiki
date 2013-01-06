@@ -37,9 +37,11 @@ Two guides exist to aid in this endeavour:
 
 ####Signature Development Utility 
 
+The signature development utility will output a signature file for a single signature, or, exemplar of format. The XML could be manipulated by hand to enable it to contain multiple signatures similar to the standard DROID signature file. 
+
 * [The National Archives - Signature Development Utility](http://test.linkeddatapronom.nationalarchives.gov.uk/sigdev/index.htm)
 
-* [[Mirror] exponentialdecay.co.uk](http://exponentialdecay.co.uk/sd/index.htm)
+* [exponentialdecay.co.uk - Signature Development Utility [Mirror]](http://exponentialdecay.co.uk/sd/index.htm)
 
 ###Benefits
 
