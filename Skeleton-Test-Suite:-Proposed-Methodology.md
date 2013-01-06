@@ -23,15 +23,23 @@ Because this byte sequence is so short and the signature so specific, it is unli
 - **Test** DROID matches your skeleton file
 - **Test** your signature against a complete skeleton corpus looking for collisions
 - **Submit** your signature, skeleton file and primary sources (optional) to signature authority
-- **Submit** your skeleton file to skeleton corpus holder
+- **Submit** your skeleton file to skeleton corpus holder for **host**-ing
 
-The complete methodology is iterative. That is, when collisions are discovered using your newly developed signature, it is important to review your work and develop a more robust, non-colliding signature. This process is further iterative if it looks like a change should be made to the existing pattern in the PRONOM database.
+This methodology is iterative. That is, when collisions are discovered using your newly developed signature, it is important to review your work and develop a more robust, non-colliding signature. This process is further iterative if it looks like a change should be made to the existing pattern in the PRONOM database.
 
 ####How to research and develop signatures for file format identification
-http://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf
+
+Two guides exist to aid in this endeavour:
+
+* [Jay Gatusso - Basic Guide to Writing New Format Signatures](http://www.openplanetsfoundation.org/system/files/how%20to%20write%20a%20sig%20file%20v1.1.pdf)
+
+* [The National Archives - PRONOM Signature Research](http://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf)
 
 ####Signature Development Utility 
-http://test.linkeddatapronom.nationalarchives.gov.uk/sigdev/index.htm 
+
+* [The National Archives - Signature Development Utility](http://test.linkeddatapronom.nationalarchives.gov.uk/sigdev/index.htm)
+
+* [[Mirror] exponentialdecay.co.uk](http://exponentialdecay.co.uk/sd/index.htm)
 
 ###Benefits
 
