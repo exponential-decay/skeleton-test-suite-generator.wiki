@@ -14,27 +14,18 @@ Copy and paste the sequence ```CA FE BA BE``` into a hex editor, save it, prefer
 
 Because this byte sequence is so short and the signature so specific, it is unlikely that it would clash with another in the PRONOM database. A signature for a format that, for example, is only looking for the hex sequence ```CAFE``` at the beginning of a file, or one including DROID regular expression syntaxt, e.g. ```CA[FA:FF]{1}BE``` will match this file. By creating the skeleton file and checking its identification in DROID we can **prove** that no signatures with a similar footprint exist in PRONOM; further testing of new signatures against this file and files representing the rest of the signatures in the PRONOM database in future can **prove** that no signatures are put into the database which will jeopardise the uniqueness of this identification. This is the premis on which this work is based. 
 
-##Proposed Methodology - **Create** ~ **Test** ~ **Submit** ~ **Host** -
+##Proposed Methodology ~ **Create** ~ **Test** ~ **Submit** ~ **Host** ~
 
 - Research your file format
 - **Create** your DROID compatible signature and signature file
 - **Test**, using DROID against your format, primary sources
 - Copy and paste the pertinent bytes into a hex editor and save out as a skeleton file/s
 - **Test** DROID matches your skeleton file
+- **Test** your signature against a complete skeleton corpus looking for collisions
 - **Submit** your signature, skeleton file and primary sources (optional) to signature authority
 - **Submit** your skeleton file to skeleton corpus holder
 
-- create / submit / host
-- if collision consider modifying signature being worked on or of the existing signature in the PRONOM database. 
-- in doing this, and submitting a shell then communication between both parties is transparent. The benefits of submitting a format sample should be apparent, but experience has shown this isn't always possible
-- Manual is important. Automate large bouts of development?
-- Modern hex editors, such as [HxD](http://mh-nexus.de/en/hxd/) allow for the insertion of a set number of same value bytes, e.g. 65536 null bytes.This makes the development of these files manually much more manageable. 
-- New signature file equals new tag of the repository in GitHub
-- New signature file should see a submission of skeleton files for the repository in GitHub
-- Should avoid auto-generation of suite, but perhaps this is the most sustainable solution
-- Issue? Formats, e.g. Standard PDF, PDF 1.4 fmt/18 Artificially condensed in automated output: %PDF-1.4%%EOF - Is there rational to samples like this padded, or is this requirement in the first place just a psychological illusion and in the second, nice to have to push DROID harder? (randomness)
-- Tags can be used to view consistency between skeleton suite files
-- Integrity of data relies immediately on the identification of the format (being able to retrieve the data dependent on being able to read the format to retrieve it) and format identification relies on the integrity and quality of resources such as PRONOM and the skeleton suite has been able to demonstrate areas in PRONOM that need improving...
+The complete methodology is iterative. That is, when collisions are discovered using your newly developed signature, it is important to review your work and develop a more robust, non-colliding signature. This process is further iterative if it looks like a change should be made to the existing pattern in the PRONOM database.
 
 ####How to research and develop signatures for file format identification
 http://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf
