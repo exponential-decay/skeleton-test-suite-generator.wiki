@@ -4,7 +4,7 @@ The DROID Skeleton Test Suite Generator (skeleton-test-suite-generator) is a too
 
 This page is for collecting documentation about the project and its methodology. Please follow the links below:
 
-* [**Skeleton Test Suite: Proposed Methodology**](https://github.com/exponential-decay/skeleton-test-suite-generator/wiki/Skeleton-Test-Suite:-Proposed-Methodology)
+* [**Skeleton Test Suite: Proposed Methodology**](https://github.com/exponential-decay/skeleton-test-suite-generator/wiki/Skeleton-Test-Suite---Proposed-Methodology)
 
 Project documents:
 
@@ -12,4 +12,3 @@ Project documents:
 * [**v0.1-BETA Test Suite - zip**] (https://github.com/downloads/exponential-decay/skeleton-test-suite-generator/skeleton-suite-v0.1-BETA.zip)
 
 To discuss this work with me, contact me via the addresses listed on GitHub or find me on twitter: [**@beet_keeper**](https://twitter.com/beet_keeper)
-
