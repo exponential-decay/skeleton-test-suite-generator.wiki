@@ -6,9 +6,14 @@ This page is for collecting documentation about the project and its methodology.
 
 * [**Skeleton Test Suite: Proposed Methodology**](https://github.com/exponential-decay/skeleton-test-suite-generator/wiki/Skeleton-Test-Suite---Proposed-Methodology)
 
-Project documents:
+**Project documents:**
 
-* [**Test Suite Generator v0.1-BETA testing results - pdf**] [skeleton-test-suite-generator-v0.1-BETA-results.pdf]
+***v0.1-BETA Results***
+* [**Test Suite Generator v0.1-BETA testing results - pdf**] (skeleton-test-suite-generator-v0.1-BETA-results.pdf)
 * [**v0.1-BETA Test Suite - zip**] (https://github.com/downloads/exponential-decay/skeleton-test-suite-generator/skeleton-suite-v0.1-BETA.zip)
+
+***v0.1-BETA Results***
+* [**Test Suite Generator v0.1-BETA testing results - pdf**] (skeleton-test-suite-generator-v0.2-BETA-results.pdf)
+* [**v0.1-BETA Test Suite - zip**] (https://github.com/downloads/exponential-decay/skeleton-test-suite-generator/skeleton-suite-v0.2-BETA.zip)
 
 To discuss this work with me, contact me via the addresses listed on GitHub or find me on twitter: [**@beet_keeper**](https://twitter.com/beet_keeper)
