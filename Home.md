@@ -9,11 +9,11 @@ This page is for collecting documentation about the project and its methodology.
 **Project documents:**
 
 ***v0.1-BETA Results***
-* [**Test Suite Generator v0.1-BETA testing results - pdf**] (wiki/skeleton-test-suite-generator-v0.1-BETA-results.pdf)
-* [**v0.1-BETA Test Suite - zip**] (wiki/skeleton-suite-v0.1-BETA.zip)
+* [**Test Suite Generator v0.1-BETA testing results - pdf**](wiki/skeleton-test-suite-generator-v0.1-BETA-results.pdf)
+* [**v0.1-BETA Test Suite - zip**](wiki/skeleton-suite-v0.1-BETA.zip)
 
 ***v0.2-BETA Results***
-* [**Test Suite Generator v0.2-BETA testing results - pdf**] (wiki/skeleton-test-suite-generator-v0.2-BETA-results.pdf)
-* [**v0.2-BETA Test Suite - zip**] (wiki/skeleton-suite-v0.2-BETA.zip)
+* [**Test Suite Generator v0.2-BETA testing results - pdf**](wiki/skeleton-test-suite-generator-v0.2-BETA-results.pdf)
+* [**v0.2-BETA Test Suite - zip**](wiki/skeleton-suite-v0.2-BETA.zip)
 
 To discuss this work with me, contact me via the addresses listed on GitHub or find me on twitter: [**@beet_keeper**](https://twitter.com/beet_keeper)
